@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.310 --> 00:00:03.560 line:75%
+Our brownie product codes are
+a mix of wide and narrow letters,
+
+00:00:03.560 --> 00:00:06.330 line:75%
+different cases,
+and different separators.
+
+00:00:06.880 --> 00:00:09.630 line:75%
+Let's tidy them up in Brownie.
+
+00:00:10.110 --> 00:00:13.070 line:75%
+First, convert the letters
+and numbers to half width.
+
+00:00:13.420 --> 00:00:16.380 line:75%
+Then change the letters to uppercase.
+
+00:00:16.860 --> 00:00:18.380 line:75%
+See those little marks?
+
+00:00:18.380 --> 00:00:22.340 line:75%
+They're extra spaces at the start
+and end of some lines.
+
+00:00:22.930 --> 00:00:25.640 line:75%
+Use Trim on each line to remove them.
+
+00:00:26.150 --> 00:00:29.240 line:75%
+Finally, click the plus
+sign and choose Replace.
+
+00:00:29.240 --> 00:00:32.730 line:75%
+Change each underscore to a hyphen.
+
+00:00:33.170 --> 00:00:35.830 line:75%
+Let's compare the two lists.
+
+00:00:36.210 --> 00:00:38.340 line:75%
+The numbers haven't changed,
+
+00:00:38.340 --> 00:00:41.840 line:75%
+and now all five codes
+follow the same format.

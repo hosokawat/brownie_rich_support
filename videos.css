@@ -1,4 +1,4 @@
-/* Video guide styles are scoped to the Japanese support page. */
+/* Shared styles for the two localized video galleries. */
 .videos .video-note{color:var(--muted);font-size:.93rem;max-width:52rem;margin:0 0 22px}
 .videos .video-list{display:grid;gap:10px}
 .videos .video-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -15,7 +15,7 @@
 .videos .video-content{padding:0 19px 17px}
 .videos .video-content > p:first-child{color:var(--muted);font-size:.95rem;margin:0 0 12px}
 .videos video{display:block;background:#221a1d;width:100%;height:auto;aspect-ratio:16/9;border-radius:9px}
-.videos video::cue{background-color:#321f18;color:#fff;font:600 clamp(13px,2.37vh,22px) system-ui,"Hiragino Sans",sans-serif;text-shadow:0 0 2px #22130c,0 1px 3px #22130c}
+.videos video::cue{background-color:#321f18;color:#fff;font-family:system-ui,"Hiragino Sans",sans-serif;font-weight:600;text-shadow:0 0 2px #22130c,0 1px 3px #22130c}
 .videos video::-webkit-media-text-track-display{background-color:#321f18;color:#fff;padding:1px 5px;border-radius:4px}
 .videos .video-links{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem;margin:12px 0 0}
 .videos .video-credit{margin:20px 0 0;color:var(--muted);font-size:.85rem}
