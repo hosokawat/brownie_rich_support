@@ -7,4 +7,4 @@
 - `privacy-ja.html` と `privacy-en.html` は各言語のプライバシーポリシーです。
 - `icon.png` はアプリのアイコン、`.nojekyll` は GitHub Pages 用です。
 
-公開先 は https://hosokawat.github.io/brownie_rich_support/ です。ブラウザの言語による移動と、直接の言語別 URL の両方を確認してください。
+公開先は https://hosokawat.github.io/brownie_crispy_support/ です。ブラウザの言語による移動と、直接の言語別 URL の両方を確認してください。
